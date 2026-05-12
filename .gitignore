@@ -1,0 +1,13 @@
+node_modules
+.next
+.vercel
+.env
+.env.local
+.env.*.local
+dist
+coverage
+tsconfig.tsbuildinfo
+ml-service/.venv
+ml-service/__pycache__
+ml-service/model.pkl
+*.pyc
